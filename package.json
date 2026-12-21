@@ -1,7 +1,7 @@
 {
   "name": "hexatecla",
   "displayName": "Hexatecla",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "publisher": "renatolupulo496-netizen",
   "description": "Inserta caracteres Unicode a partir de códigos hexadecimales.",
   "engines": {
@@ -12,7 +12,7 @@
     "Other"
   ],
   "scripts": {
-    "test": "node --test test.js editor.test.js"
+    "test": "node --test test.js editor.test.js linux/alt.test.js"
   },
   "activationEvents": [
     "onStartupFinished"

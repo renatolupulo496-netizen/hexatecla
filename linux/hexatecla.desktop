@@ -1,0 +1,7 @@
+[Desktop Entry]
+Type=Application
+Name=Hexatecla Alt
+Comment=Activa los códigos Alt decimales con Bloq Num en X11
+Exec=/usr/bin/hexatecla-alt
+TryExec=/usr/bin/hexatecla-alt
+Terminal=false

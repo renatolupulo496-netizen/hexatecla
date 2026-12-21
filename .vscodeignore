@@ -1,0 +1,10 @@
+.build/**
+dist/**
+.git/**
+.gitignore
+cli.js
+test.js
+*.sh
+PUBLICAR.md
+.github/**
+editor.test.js

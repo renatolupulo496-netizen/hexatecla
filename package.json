@@ -1,0 +1,35 @@
+{
+  "name": "hexatecla",
+  "displayName": "Hexatecla",
+  "version": "0.1.0",
+  "publisher": "renatolupulo496-netizen",
+  "description": "Inserta caracteres Unicode a partir de códigos hexadecimales.",
+  "engines": {
+    "vscode": "^1.80.0"
+  },
+  "main": "./extension.js",
+  "categories": [
+    "Other"
+  ],
+  "scripts": {
+    "test": "node --test test.js editor.test.js"
+  },
+  "activationEvents": [
+    "onStartupFinished"
+  ],
+  "contributes": {
+    "commands": [
+      {
+        "command": "hexatecla.insertar",
+        "title": "Hexatecla: Insertar Unicode"
+      }
+    ],
+    "keybindings": [
+      {
+        "command": "hexatecla.insertar",
+        "key": "ctrl+alt+u",
+        "when": "editorTextFocus && !editorReadonly"
+      }
+    ]
+  }
+}

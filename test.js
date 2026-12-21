@@ -1,0 +1,7 @@
+const test = require('node:test')
+const assert = require('node:assert/strict')
+const convertir = require('./convertir')
+for (const [codigo, texto] of [['00F1','ñ'],['U+271D','✝'],['0x1F600','😀'],[' 006E 0303 ','n\u0303'],['41 20 42','A B'],['10FFFF','\u{10ffff}'],['0','\0']])
+  test(codigo, () => assert.equal(convertir(codigo), texto))
+for (const error of ['','D800','DFFF','110000','41 ZZ','-1','0x','1234567'])
+  test('rechazar ' + error, () => assert.throws(() => convertir(error)))
